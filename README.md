@@ -24,7 +24,7 @@
 
 ## Результати
 
-- Зелений запуск: <посилання>
-- Червоний через покриття: <посилання>
-- Червоний через тест: <посилання>
+- Зелений запуск: https://github.com/Saaaabhf/flask-ci-demo/actions/runs/46314148900
+- Червоний через покриття: https://github.com/Saaaabhf/flask-ci-demo/actions/runs/46314548172
+- Червоний через тест: https://github.com/Saaaabhf/flask-ci-demo/actions/runs/46314799918
 - Пакет: https://github.com/Saaaabhf/flask-ci-demo/pkgs/container/flask-ci-demo
